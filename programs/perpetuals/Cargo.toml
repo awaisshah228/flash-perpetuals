@@ -1,0 +1,24 @@
+[package]
+name = "perpetuals"
+version = "15.2.0"
+description = "Flash Trade Perpetuals Exchange - Generated from IDL"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "perpetuals"
+
+[features]
+no-entrypoint = []
+no-idl = []
+no-log-ix-name = []
+cpi = ["no-entrypoint"]
+default = []
+test = []
+idl-build = ["anchor-lang/idl-build", "anchor-spl/idl-build"]
+
+[dependencies]
+anchor-lang = "0.32.1"
+anchor-spl = "0.32.1"
+num-traits = "0.2"
+ahash = { workspace = true }
